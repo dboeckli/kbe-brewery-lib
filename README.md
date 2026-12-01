@@ -1,5 +1,13 @@
 # kbe-brewery-lib
 
+[![Maven Build](https://github.com/dboeckli/kbe-brewery-lib/actions/workflows/maven-build.yml/badge.svg)](https://github.com/dboeckli/kbe-brewery-lib/actions/workflows/maven-build.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=dboeckli_kbe-brewery-lib&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=dboeckli_kbe-brewery-lib)
+[![Coverage](https://sonarcloud.io/api/project_badges/measure?project=dboeckli_kbe-brewery-lib&metric=coverage)](https://sonarcloud.io/summary/new_code?id=dboeckli_kbe-brewery-lib)
+[![Maintainability Rating](https://sonarcloud.io/api/project_badges/measure?project=dboeckli_kbe-brewery-lib&metric=sqale_rating)](https://sonarcloud.io/summary/new_code?id=dboeckli_kbe-brewery-lib)
+[![Reliability Rating](https://sonarcloud.io/api/project_badges/measure?project=dboeckli_kbe-brewery-lib&metric=reliability_rating)](https://sonarcloud.io/summary/new_code?id=dboeckli_kbe-brewery-lib)
+[![Security Rating](https://sonarcloud.io/api/project_badges/measure?project=dboeckli_kbe-brewery-lib&metric=security_rating)](https://sonarcloud.io/summary/new_code?id=dboeckli_kbe-brewery-lib)
+
 Pure Maven **library** project (`packaging=jar`, Spring Boot parent `4.1.1`, Java 25) that shares
 DTOs and domain events across the kbe modules. There is no Spring Boot application, no main class,
 and no Docker/Helm/K8s setup — this module only publishes reusable artifacts to GitHub Packages
@@ -44,7 +52,7 @@ this repo, starts opencode, and connects the IntelliJ MCP server.
 Allow the kit source (GitHub without cloning):
 
 ```powershell
-sbx settings set kit.allowedSources --% "[\"docker.io/\",\"codeberg.org/dboeckli/\"]"
+sbx settings set kit.allowedSources --% "[\"docker.io/\",\"github.com/dboeckli/\",\"codeberg.org/dboeckli/\"]"
 ```
 
 Start a new sandbox:
@@ -57,3 +65,7 @@ sbx run docker.io/domboeckli/sbx-opencode:latest `
     "C:\development\maven-repo:ro"
 ```
 
+## Credits
+
+Many thanks to **John Thompson** ([@springframeworkguru](https://github.com/springframeworkguru), [springframework.guru](https://springframework.guru))
+for his excellent Spring Framework / Spring Boot courses on Udemy.

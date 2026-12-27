@@ -45,6 +45,6 @@ via `.github/**`, no `application*.yaml` files exist) and the shell step uses sh
 
 - CI (`.github/workflows/`): `maven-build.yml` builds + deploys snapshots to GitHub Packages and
   runs SonarCloud analysis in the `analyze` job; `release.yml` runs
-  `mvn release:prepare release:perform` on main/master only (version must be `-SNAPSHOT`).
+  `./mvnw release:prepare release:perform` on main/master only (version must be `-SNAPSHOT`).
 - Dependency updates are managed via `.github/dependabot.yml` and `.github/renovate.json`; validate
   changes with `renovate-config-validator .github/renovate.json`.
